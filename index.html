@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Фитнес с Катей Усмановой — похудение, фигура, зал, форма после родов</title>
+  <meta name="description" content="Авторские фитнес-программы чемпионки: похудеть, подтянуть попу и живот, набрать форму в зале, восстановиться после родов. Без диет." />
+  <meta property="og:title" content="Фитнес с чемпионкой Катей Усмановой" />
+  <meta property="og:description" content="Авторские фитнес-программы чемпионки: похудеть, подтянуть попу и живот, набрать форму в зале, восстановиться после родов. Без диет." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="shortcut icon" href="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/240/h/fb783df3c47bb9bdf8432ac158d24131.png" />
+
+  <style>
+@font-face {
+  font-family: 'Gilroy';
+  src: url('https://fs.getcourse.ru/fileservice/file/download/h/c5ad85b5bf16600a49d40ad5ed235e33.woff/a/934144/sc/228') format('woff');
+  font-weight: 400; font-style: normal;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('https://fs.getcourse.ru/fileservice/file/download/h/6e5d6a1c28b12636f6043ff99fc0ce86.woff/a/934144/sc/205') format('woff');
+  font-weight: 500; font-style: normal;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('https://fs.getcourse.ru/fileservice/file/download/h/a0b69f25a8d7f98144131ebbd1a90d1e.woff/a/934144/sc/234') format('woff');
+  font-weight: 600; font-style: normal;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --pink: #F66297;
+  --pink-light: #F6629730;
+  --gray-bg: #F3F3F3;
+  --white: #ffffff;
+  --text: #000000;
+  --text-gray: #555555;
+  --text-light: #878787;
+  --radius: 30px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Gilroy', Roboto, sans-serif;
+  font-weight: 400;
+  background: var(--gray-bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; transition: all .3s; }
+
+img { max-width: 100%; display: block; }
+
+/* ── PUSH BANNER ── */
+#push-banner {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: #fff3f7;
+  border-bottom: 2px solid var(--pink);
+  padding: 10px 16px;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  transform: translateY(-100%);
+  transition: transform .4s ease;
+}
+#push-banner.visible { transform: translateY(0); }
+#push-banner p { font-size: 13px; font-weight: 500; }
+#push-banner strong { color: var(--pink); }
+.btn-push {
+  background: var(--pink); color: #fff; border: none;
+  border-radius: 100px; padding: 8px 18px;
+  font-size: 12px; font-weight: 600; cursor: pointer;
+  font-family: inherit; white-space: nowrap;
+  text-transform: uppercase; letter-spacing: 1px;
+}
+#push-close {
+  background: none; border: none;
+  color: #aaa; font-size: 20px; cursor: pointer; line-height: 1;
+}
+
+/* ── CONTAINER ── */
+.container { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+/* ── HERO (Desktop) ── */
+.hero-desktop {
+  background: var(--gray-bg);
+  padding: 60px 0 40px;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.hero-title {
+  font-size: 36px; font-weight: 600; line-height: 1.2;
+  color: var(--pink); text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.hero-subtitle {
+  font-size: 26px; font-weight: 500; line-height: 1.2;
+  color: var(--pink); margin-bottom: 40px;
+}
+.hero-desc {
+  font-size: 18px; font-weight: 500; line-height: 1.2;
+  color: var(--text); margin-bottom: 40px;
+}
+.hero-img img { width: 100%; border-radius: var(--radius); }
+.hero-vpn {
+  font-size: 14px; font-weight: 500;
+  color: var(--text-light); margin-top: 8px;
+}
+
+/* ── HERO (Mobile) ── */
+.hero-mobile {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin: 16px;
+  text-align: center;
+  display: none;
+}
+.hero-mobile .hero-title { font-size: 22px; text-align: center; }
+.hero-mobile .hero-subtitle { font-size: 18px; text-align: center; margin-bottom: -10px; }
+.hero-mobile .hero-desc { font-size: 15px; text-align: center; margin-bottom: 16px; }
+
+/* ── BUTTONS ── */
+.btn-pink {
+  display: inline-block;
+  background: var(--pink); color: #fff;
+  border: none; border-radius: 100px;
+  padding: 22px 40px;
+  font-size: 16px; font-weight: 600; letter-spacing: 2px;
+  text-transform: uppercase; cursor: pointer;
+  font-family: inherit; transition: opacity .2s, transform .15s;
+  text-align: center;
+}
+.btn-pink:hover { opacity: .88; transform: translateY(-1px); }
+.btn-pink:active { transform: translateY(1px); }
+.btn-pink-sm {
+  display: inline-block;
+  background: var(--pink); color: #fff;
+  border: none; border-radius: 100px;
+  padding: 10px 22px;
+  font-size: 15px; font-weight: 500;
+  cursor: pointer; font-family: inherit;
+  transition: opacity .2s;
+}
+.btn-pink-sm:hover { opacity: .85; }
+
+/* ── SECTION BLOCK ── */
+.section { padding: 60px 0; }
+.section-sm { padding: 45px 0; }
+
+/* ── WHITE CARD ── */
+.white-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+/* ── SECTION TITLE ── */
+.sec-title {
+  font-size: 28px; font-weight: 500; line-height: 1.2;
+  margin-bottom: 20px; text-align: center;
+}
+.sec-title .pink { color: var(--pink); }
+
+/* ── INFO ITEMS (credentials) ── */
+.info-items { display: flex; flex-direction: column; gap: 10px; }
+.info-item { display: flex; align-items: flex-start; gap: 12px; text-align: left; }
+.info-item img { width: 30px; height: 30px; object-fit: contain; flex-shrink: 0; }
+.info-item-text { font-size: 16px; font-weight: 400; color: var(--text); }
+
+/* ── SLIDER ── */
+.slider-wrap {
+  display: flex; gap: 20px;
+  overflow-x: auto; scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 10px;
+}
+.slider-wrap::-webkit-scrollbar { height: 6px; }
+.slider-wrap::-webkit-scrollbar-thumb { background: var(--pink); border-radius: 3px; }
+.slider-item { flex: 0 0 auto; scroll-snap-align: start; }
+.slider-item img { width: 300px; height: 300px; object-fit: cover; border-radius: var(--radius); }
+.slide-hint {
+  font-size: 12px; color: var(--pink);
+  display: inline-flex; align-items: center; gap: 4px; margin-top: 8px;
+}
+.slide-hint img { width: 14px; height: 14px; }
+
+/* ── SQUARES GRID ── */
+.squares-grid {
+  display: flex; flex-wrap: wrap; gap: 15px; justify-content: center;
+  margin-top: 12px;
+}
+.sq {
+  width: 250px; height: 250px;
+  border-radius: var(--radius);
+  background-size: cover; background-position: center;
+}
+.sq-sm {
+  width: 60px; height: 60px;
+  border-radius: 15px;
+  background-size: cover; background-position: center;
+}
+
+/* ── MARATHON CARDS ── */
+.marathon-list { display: flex; flex-direction: column; gap: 20px; }
+.marathon-card {
+  position: relative;
+  background: var(--white); border-radius: var(--radius);
+  overflow: hidden; display: flex;
+  min-height: 260px; padding-bottom: 15px;
+}
+.marathon-card.flagship { border: 2px solid var(--pink); }
+.marathon-card img {
+  position: absolute; left: 0; bottom: 0;
+  height: 100%; width: auto; object-fit: cover;
+}
+.marathon-info {
+  position: relative; margin-left: 50%;
+  padding: 20px; width: 50%;
+  display: flex; flex-direction: column; justify-content: flex-start;
+}
+.marathon-tag { color: var(--pink); font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+.marathon-badge {
+  background: var(--pink-light); color: var(--pink);
+  font-size: 14px; font-weight: 600;
+  border-radius: 100px; padding: 6px 20px;
+  width: fit-content; margin-bottom: 10px;
+}
+.marathon-title { color: var(--text); font-size: 20px; font-weight: 500; margin-bottom: 8px; }
+.marathon-text {
+  color: var(--text-gray); font-size: 15px; font-weight: 400;
+  line-height: 1.4; margin-bottom: 15px; flex: 1;
+}
+.marathon-text strong { color: var(--text); font-weight: 500; }
+
+/* ── LIVE BLOCK ── */
+.live-block {
+  background: #f6f6f6; border-radius: var(--radius);
+  padding: 15px; margin-bottom: 20px;
+}
+.live-status { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.live-dot {
+  width: 14px; height: 14px; border-radius: 50%;
+  background: #4CD964; box-shadow: 0 0 10px rgba(76,217,100,.5);
+  flex-shrink: 0;
+}
+.live-text { font-size: 16px; color: #333; }
+.live-count { font-size: 30px; font-weight: 500; }
+
+/* ── RESULTS SLIDER (tall photos) ── */
+.tall-slider .slider-item img {
+  width: 180px; height: 320px;
+  object-fit: cover; border-radius: var(--radius);
+}
+.result-slider .slider-item img {
+  width: 180px; height: 180px;
+  object-fit: cover; border-radius: var(--radius);
+}
+
+/* ── GUARANTEE ITEMS ── */
+.guarantee-list { display: flex; flex-direction: column; gap: 20px; }
+.guarantee-item { display: flex; align-items: flex-start; gap: 8px; }
+.guarantee-item img { width: 30px; height: 30px; object-fit: contain; flex-shrink: 0; }
+.guarantee-text { font-size: 16px; line-height: 1.5; color: var(--text-gray); }
+.guarantee-text .g-title { font-size: 18px; font-weight: 500; color: var(--text); display: block; }
+
+/* ── FAQ ── */
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid #ddd; padding: 14px 0; }
+.faq-q {
+  display: flex; justify-content: space-between; align-items: center;
+  cursor: pointer; gap: 12px;
+}
+.faq-q:hover { color: var(--pink); }
+.faq-q-text { font-size: 15px; font-weight: 500; flex: 1; text-align: left; }
+.faq-icon { font-size: 22px; transition: transform .3s; flex-shrink: 0; color: var(--text-gray); }
+.faq-item.open .faq-icon { transform: rotate(45deg); color: var(--pink); }
+.faq-answer {
+  max-height: 0; overflow: hidden;
+  transition: max-height .4s ease, padding .3s;
+}
+.faq-item.open .faq-answer { max-height: 400px; padding-top: 8px; }
+.faq-answer p { font-size: 14px; color: var(--text-gray); line-height: 1.6; text-align: left; }
+.faq-answer a { color: var(--pink); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--gray-bg);
+  padding: 40px 16px;
+  max-width: 900px; margin: 0 auto;
+}
+.footer-company { color: var(--text-light); font-size: 14px; line-height: 1.8; margin: 10px 0 20px; }
+.footer-company strong { color: #444; font-size: 16px; }
+.footer-links a {
+  display: block; color: var(--text-light);
+  font-size: 14px; font-weight: 500; line-height: 2;
+}
+.footer-links a:hover { color: var(--pink); }
+.footer-social { display: flex; gap: 12px; margin-top: 20px; }
+.footer-social img { width: 32px; height: 32px; object-fit: contain; }
+
+/* ── COOKIE ── */
+#cookie-banner {
+  position: fixed; bottom: 50px; left: 50%; transform: translateX(-50%);
+  background: var(--white); border-radius: 16px;
+  padding: 22px; max-width: 900px; width: calc(100% - 60px);
+  z-index: 999; box-shadow: 0 0 27px rgba(14,35,38,.14);
+  display: flex; flex-direction: column; gap: 12px;
+  font-size: 16px; line-height: 1.46; transition: opacity .4s;
+}
+#cookie-banner.hidden { opacity: 0; pointer-events: none; }
+.cookie-btn {
+  background: #0FF3AF; color: #000;
+  border: none; border-radius: 24px;
+  padding: 0 16px; font-size: 16px; font-weight: 700;
+  line-height: 32px; text-transform: uppercase;
+  letter-spacing: .05em; cursor: pointer;
+  width: fit-content;
+}
+.cookie-btn:hover { background: #18D297; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1020px) {
+  .desktop-only { display: none !important; }
+  .mobile-only { display: block !important; }
+  .hero-mobile { display: block; }
+  .marathon-card { min-height: 180px; }
+  .marathon-card img { width: 50%; height: 100%; }
+  .marathon-info { font-size: 13px; }
+  .marathon-title { font-size: 18px; }
+  .marathon-text { font-size: 13px; }
+  .sq { width: 150px; height: 150px; }
+  .slider-item img { width: 250px; height: 250px; }
+  .sec-title { font-size: 22px; }
+}
+@media (min-width: 1021px) {
+  .mobile-only { display: none !important; }
+}
+
+/* ── SECTION DIVIDER ── */
+.section-block {
+  background: var(--gray-bg);
+  padding: 60px 0;
+}
+.section-block-sm { padding: 45px 0; }
+
+.centered { text-align: center; }
+
+/* Additional overrides for small screens */
+@media (max-width: 640px) {
+  .hero-title { font-size: 26px; }
+  .btn-pink { padding: 20px 24px; width: 100%; font-size: 15px; }
+  .btn-pink-sm { width: 100%; text-align: center; margin-top: 15px; }
+  .sq-sm { width: 40px; height: 40px; border-radius: 10px; }
+  #cookie-banner { bottom: 15px; width: calc(100% - 30px); font-size: 14px; padding: 16px; }
+}
+  </style>
+</head>
+<body>
+
+<!-- PUSH BANNER -->
+<div id="push-banner">
+  <p>🔔 Подпишитесь на <strong>уведомления</strong> и получайте новые тренировки первыми</p>
+  <button class="btn-push" onclick="requestPush()">Разрешить</button>
+  <button id="push-close" onclick="closePushBanner()">✕</button>
+</div>
+
+<!-- ═══════════════════════════════════
+     HERO DESKTOP
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-title">Приведите тело в форму с чемпионкой Катей Усмановой</div>
+        <div class="hero-subtitle">без диет, голода и запретов<br>с пользой для здоровья</div>
+        <div class="hero-desc">Похудеть, подтянуть попу и живот, набрать форму<br>в зале, восстановиться после родов — тренировки<br>и питание под вашу цель</div>
+        <button class="btn-pink" onclick="location.href='https://usmanovafit.gymteam.ru/maysale2026_7'">Выбрать программу</button>
+        <p class="hero-vpn" style="margin-top:10px">Для корректной работы сайта отключите VPN</p>
+      </div>
+      <div class="hero-img">
+        <img src="https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/8d7e3aa384b597937b9504925ead6325.png/s/s1200x/a/934144/sc/68" alt="Катя Усманова" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO MOBILE -->
+<div class="section-block-sm mobile-only" style="padding:0">
+  <div style="background:#F3F3F3;padding:20px 16px">
+    <div class="white-card" style="text-align:center">
+      <div class="hero-title" style="font-size:22px;text-align:center;margin-bottom:10px">Приведите тело в форму<br>с чемпионкой Катей Усмановой</div>
+      <div class="hero-subtitle" style="font-size:18px;text-align:center;margin-bottom:-10px">без диет, голода и запретов<br>с пользой для здоровья</div>
+      <img src="https://fs-thb01.getcourse.ru/fileservice/file/thumbnail/h/0ab22056b482979979f9203c2db57c87.png/s/s1200x/a/934144/sc/17" alt="Катя Усманова" style="margin:0 auto" />
+      <p style="font-size:15px;font-weight:500;line-height:1.2;color:#000;margin-bottom:16px">Похудеть, подтянуть попу и живот, набрать форму в зале, восстановиться после родов — тренировки и питание под вашу цель</p>
+      <button class="btn-pink" onclick="location.href='https://usmanovafit.gymteam.ru/maysale2026_7'" style="width:100%">Выбрать программу</button>
+      <p style="font-size:13px;color:#777;margin-top:8px;font-weight:500">Для корректной работы сайта отключите VPN</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     О ТРЕНЕРЕ — DESKTOP
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container">
+    <div style="max-width:600px;margin:0 auto">
+      <div class="white-card">
+        <p class="sec-title">Доверьте свое тело чемпионке<br>фитнес-бикини и тренеру <span class="pink">Кате Усмановой</span></p>
+        <p style="font-size:17px;font-weight:500;line-height:1.2;margin-bottom:20px;text-align:center">С 2015 года создаёт топовые тренировки для идеальных ягодиц, плоского живота и стройности без жёстких диет.<br>Уже более 580 000+ участниц тренируются с Катей, ведь она:</p>
+        <div class="info-items" style="margin-bottom:20px">
+          <div class="info-item">
+            <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt="">
+            <div class="info-item-text">Вице-чемпионка мира и&nbsp;чемпионка России по&nbsp;фитнес-бикини</div>
+          </div>
+          <div class="info-item">
+            <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt="">
+            <div class="info-item-text">Профессиональный фитнес-тренер с&nbsp;опытом более 15&nbsp;лет</div>
+          </div>
+          <div class="info-item">
+            <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt="">
+            <div class="info-item-text">Мама 2-х детей. Всего за&nbsp;100&nbsp;дней после&nbsp;первых родов похудела на&nbsp;20&nbsp;кг&nbsp;и&nbsp;вернулась в&nbsp;прежнюю форму</div>
+          </div>
+          <div class="info-item">
+            <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt="">
+            <div class="info-item-text">Автор первых в&nbsp;России масштабных марафонов стройности</div>
+          </div>
+          <div class="info-item">
+            <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt="">
+            <div class="info-item-text">Чемпионка России и&nbsp;мира по&nbsp;жиму лёжа</div>
+          </div>
+        </div>
+        <div class="slider-wrap">
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/220/h/c79ef9787c5e268d93a54f1e02e46ec3.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/284/h/1383cc163d1d98ed9a0bc68d4a2ffc03.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/464/h/fc6a33bedad095fcceb9b228a0e26ba1.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/484/h/52d50659565480b991c629cf6453df15.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/361/h/4b1c3f214dc7c40c17af48103ddcbdeb.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/250/h/fde40eec42d735ce23b758f6b8282d08.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/327/h/d4d3841aca9fb0bd2b9666c23d217cfa.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/492/h/8a1d46cc0fd29eca5de6eee284ff79ab.png" alt=""></div>
+          <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/345/h/ad4b02d76a6edaa89ff9eb93052b54e9.png" alt=""></div>
+        </div>
+        <div class="slide-hint">Листайте вправо <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="→"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- О ТРЕНЕРЕ — MOBILE -->
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <div class="white-card">
+    <p class="sec-title" style="font-size:20px">Доверьте свое тело чемпионке<br>фитнес-бикини и тренеру <span class="pink">Кате Усмановой</span></p>
+    <p style="font-size:15px;font-weight:500;line-height:1.2;margin-bottom:14px;text-align:center">С 2015 года создаёт топовые тренировки для идеальных ягодиц, плоского живота и стройности без жёстких диет.<br>Уже более 580 000+ участниц тренируются с Катей, ведь она:</p>
+    <div class="info-items" style="margin-bottom:14px">
+      <div class="info-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt=""><div class="info-item-text" style="font-size:15px">Вице-чемпионка мира и&nbsp;чемпионка России по&nbsp;фитнес-бикини</div></div>
+      <div class="info-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt=""><div class="info-item-text" style="font-size:15px">Профессиональный фитнес-тренер с&nbsp;опытом более 15&nbsp;лет</div></div>
+      <div class="info-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt=""><div class="info-item-text" style="font-size:15px">Мама 2-х детей. Всего за 100 дней после первых родов похудела на 20 кг</div></div>
+      <div class="info-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt=""><div class="info-item-text" style="font-size:15px">Автор первых в&nbsp;России масштабных марафонов стройности</div></div>
+      <div class="info-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/304/h/b9c77eb09cdae6dee48606d88134a74c.png" alt=""><div class="info-item-text" style="font-size:15px">Чемпионка России и&nbsp;мира по&nbsp;жиму лёжа</div></div>
+    </div>
+    <div class="slider-wrap">
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/220/h/c79ef9787c5e268d93a54f1e02e46ec3.png" alt="" style="width:200px;height:200px"></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/284/h/1383cc163d1d98ed9a0bc68d4a2ffc03.png" alt="" style="width:200px;height:200px"></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/464/h/fc6a33bedad095fcceb9b228a0e26ba1.png" alt="" style="width:200px;height:200px"></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/484/h/52d50659565480b991c629cf6453df15.png" alt="" style="width:200px;height:200px"></div>
+    </div>
+    <div class="slide-hint">Листайте вправо <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="→"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     КАТЕ ДОВЕРЯЮТ МИЛЛИОНЫ — DESKTOP
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container">
+    <div style="max-width:600px;margin:0 auto">
+      <div class="white-card centered">
+        <p class="sec-title">Кате доверяют миллионы.<span class="pink"> Её методы работают</span> — и об этом говорят все</p>
+        <p style="font-size:17px;font-weight:500;line-height:1.2;margin-bottom:16px">580 000+ учениц. Подкасты. Статьи<br>в СМИ. Коллаборации с звёздами.</p>
+        <div class="squares-grid">
+          <div class="sq" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/388/h/dce4cd87e1adbe9bb964e4f421a812b8.png')"></div>
+          <div class="sq" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/243/h/ab7526618678a10df39f0b43b18beedf.png')"></div>
+          <div class="sq" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/38/h/1945477762597b2c2c8e4cf8619c9d69.png')"></div>
+          <div class="sq" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/193/h/e9ae4aeeb45b346179a1450139c3d8d5.png')"></div>
+        </div>
+        <button class="btn-pink" style="margin-top:20px" onclick="location.href='https://usmanovafit.gymteam.ru/maysale2026_7'">Вернуть форму</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- КАТЕ ДОВЕРЯЮТ — MOBILE -->
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <div class="white-card centered">
+    <p class="sec-title" style="font-size:20px">Кате доверяют миллионы.<span class="pink"><br>Её методы работают</span> — и об этом говорят все</p>
+    <p style="font-size:16px;font-weight:500;margin-bottom:14px">580 000+ учениц. Подкасты. Статьи<br>в СМИ. Коллаборации с звёздами.</p>
+    <div class="squares-grid">
+      <div class="sq" style="width:150px;height:150px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/388/h/dce4cd87e1adbe9bb964e4f421a812b8.png')"></div>
+      <div class="sq" style="width:150px;height:150px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/243/h/ab7526618678a10df39f0b43b18beedf.png')"></div>
+      <div class="sq" style="width:150px;height:150px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/38/h/1945477762597b2c2c8e4cf8619c9d69.png')"></div>
+      <div class="sq" style="width:150px;height:150px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/193/h/e9ae4aeeb45b346179a1450139c3d8d5.png')"></div>
+    </div>
+    <button class="btn-pink" style="margin-top:16px;width:100%" onclick="location.href='https://usmanovafit.gymteam.ru/maysale2026_7'">Вернуть форму</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     ТРЕНИРОВКИ ДОМА — DESKTOP
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container">
+    <div style="max-width:600px;margin:0 auto">
+      <p class="sec-title" style="text-align:center;font-size:30px;margin-bottom:20px">Тренировки дома</p>
+      <div class="marathon-list">
+        <!-- Метод Усмановой -->
+        <div class="marathon-card flagship">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/129/h/9993958238de93cfb42027db3748b8fe.png" alt="">
+          <div class="marathon-info">
+            <div class="marathon-badge">ФЛАГМАН</div>
+            <div class="marathon-title">Метод Усмановой</div>
+            <div class="marathon-text"><strong>Освоите технику и втянетесь в регулярные тренировки</strong> — без травм и через силу. Первая программа, с которой начинают все ученицы Кати.</div>
+            <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+          </div>
+        </div>
+        <!-- Стройности -->
+        <div class="marathon-card">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/243/h/b425fe3374dfff385aa5305db7156a5f.png" alt="">
+          <div class="marathon-info">
+            <div class="marathon-tag">Марафон</div>
+            <div class="marathon-title">Стройности</div>
+            <div class="marathon-text"><strong>Первый видимый результат за 21 день</strong> — уходит первый жир, появляется тонус и лёгкость. Для тех, кто стартует с нуля.</div>
+            <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+          </div>
+        </div>
+        <!-- Упругая попа 1.0 -->
+        <div class="marathon-card">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/265/h/d8acf94578d7aa9c71f7b487c818a4b4.png" alt="">
+          <div class="marathon-info">
+            <div class="marathon-tag">Марафон</div>
+            <div class="marathon-title">Упругая попа 1.0</div>
+            <div class="marathon-text"><strong>Первый объём и подтянутость ягодиц</strong> — с собственным весом. Для тех, кто впервые целенаправленно работает над попой.</div>
+            <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+          </div>
+        </div>
+        <!-- Упругая попа 2.0 -->
+        <div class="marathon-card">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/115/h/24010713a536c083b2ec7afd7c1d1a14.png" alt="">
+          <div class="marathon-info">
+            <div class="marathon-tag">Марафон</div>
+            <div class="marathon-title">Упругая попа 2.0</div>
+            <div class="marathon-text"><strong>Плотные, упругие ягодицы</strong> — следующий уровень после 1.0. С резинкой и утяжелителями, для подготовленных.</div>
+            <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+          </div>
+        </div>
+        <!-- Плоский живот -->
+        <div class="marathon-card">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/284/h/9c599cbd2f0e39fa1bd12c09072e4db2.png" alt="">
+          <div class="marathon-info">
+            <div class="marathon-tag">Марафон</div>
+            <div class="marathon-title">Плоский живот</div>
+            <div class="marathon-text"><strong>Убрать вываливающийся живот,</strong> который не уходит даже после похудения. Тренировки на глубокие мышцы пресса.</div>
+            <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+          </div>
+        </div>
+        <!-- Жиросжигающий -->
+        <div class="marathon-card">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/351/h/4bbdff61ee6ece8379588a12d384bcf1.png" alt="">
+          <div class="marathon-info">
+            <div class="marathon-tag">Курс</div>
+            <div class="marathon-title">Жиросжигающий</div>
+            <div class="marathon-text"><strong>Сжечь жир и проявить рельеф — за 6 недель.</strong> Для тех, кто уже тренировался: с гантелями, по схеме интервальных нагрузок.</div>
+            <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ТРЕНИРОВКИ ДОМА — MOBILE -->
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:24px;text-align:center;margin-bottom:16px">Тренировки дома</p>
+  <div class="marathon-list">
+    <div class="marathon-card flagship">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/111/h/8c1e88fa26a8c0a386b0789c8835133e.png" alt="">
+      <div class="marathon-info"><div class="marathon-badge">ФЛАГМАН</div><div class="marathon-title">Метод Усмановой</div><div class="marathon-text"><strong>Освоите технику и втянетесь</strong> — без травм. Первая программа для всех учениц.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/243/h/b425fe3374dfff385aa5305db7156a5f.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Марафон</div><div class="marathon-title">Стройности</div><div class="marathon-text"><strong>Первый результат за 21 день</strong> — жир уходит, тонус появляется.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/265/h/d8acf94578d7aa9c71f7b487c818a4b4.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Марафон</div><div class="marathon-title">Упругая попа 1.0</div><div class="marathon-text"><strong>Первый объём ягодиц</strong> с собственным весом.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/115/h/24010713a536c083b2ec7afd7c1d1a14.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Марафон</div><div class="marathon-title">Упругая попа 2.0</div><div class="marathon-text"><strong>Плотные ягодицы</strong> — уровень после 1.0.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/315/h/48ec0a51911ca164eb3b4030fefefbe0.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Марафон</div><div class="marathon-title">Плоский живот</div><div class="marathon-text"><strong>Убрать живот,</strong> который не уходит после похудения.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/51/h/15de2ca75857102388943fbc5e22e541.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Курс</div><div class="marathon-title">Жиросжигающий</div><div class="marathon-text"><strong>Сжечь жир и рельеф за 6 недель.</strong> С гантелями, для опытных.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     ТРЕНИРОВКИ В ЗАЛЕ
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title" style="text-align:center;font-size:30px;margin-bottom:20px">Тренировки в зале</p>
+    <div class="marathon-list">
+      <div class="marathon-card">
+        <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/182/h/8261c10bf388dcc255c1368cf0ada516.png" alt="">
+        <div class="marathon-info">
+          <div class="marathon-tag">Курс</div>
+          <div class="marathon-title">Для зала</div>
+          <div class="marathon-text"><strong>Мышцы снова растут</strong> — когда дома прогресс уже встал. Готовая программа для зала на мышечный объём.</div>
+          <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</div>
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:24px;text-align:center;margin-bottom:16px">Тренировки в зале</p>
+  <div class="marathon-list">
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/116/h/62ceb8659f963b8212d5e436cbf35287.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Курс</div><div class="marathon-title">Для зала</div><div class="marathon-text"><strong>Мышцы снова растут</strong> — когда дома прогресс встал.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     БЕРЕМЕННОСТЬ И РОДЫ
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title" style="text-align:center;font-size:30px;margin-bottom:20px">Беременность и после родов</p>
+    <div class="marathon-list">
+      <div class="marathon-card">
+        <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/389/h/670dcb85eab5786fd01def671ea3da4f.png" alt="">
+        <div class="marathon-info">
+          <div class="marathon-tag">Курс</div>
+          <div class="marathon-title">Для беременных</div>
+          <div class="marathon-text"><strong>Лёгкие роды и тело без перегрузки</strong> — безопасные тренировки на всех триместрах. Те самые, по которым Катя тренировалась в свои беременности.</div>
+          <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+        </div>
+      </div>
+      <div class="marathon-card">
+        <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/97/h/b88878684e2c798665d456e839aae6c7.png" alt="">
+        <div class="marathon-info">
+          <div class="marathon-tag">Курс</div>
+          <div class="marathon-title">Восстановление<br>после родов</div>
+          <div class="marathon-text"><strong>Вернётесь в форму после родов и кесарева</strong> — сначала диастаз, тазовое дно и осанка, потом стройность и тонус.</div>
+          <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</div>
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:24px;text-align:center;margin-bottom:16px">Беременность<br>и после родов</p>
+  <div class="marathon-list">
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/64/h/a8705768b8d2efe42279a16d72d82371.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Курс</div><div class="marathon-title">Для беременных</div><div class="marathon-text"><strong>Лёгкие роды</strong> — безопасные тренировки на всех триместрах.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/73/h/72d06e083a42cb05432cadc2264550a8.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Курс</div><div class="marathon-title">Восстановление<br>после родов</div><div class="marathon-text"><strong>Вернётесь в форму</strong> — диастаз, тазовое дно, стройность.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     ПИТАНИЕ
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title" style="text-align:center;font-size:30px;margin-bottom:20px">Питание</p>
+    <div class="marathon-list">
+      <div class="marathon-card flagship">
+        <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/104/h/468c85a2ea7c865ae30349257111fd6f.png" alt="">
+        <div class="marathon-info">
+          <div class="marathon-badge">БЕСТСЕЛЛЕР</div>
+          <div class="marathon-title">ИИ-нутрициолог</div>
+          <div class="marathon-text"><strong>Едите без срывов и понимаете своё тело</strong> — питание, тренировки, анализы в кармане. Подскажет, поддержит, не осудит.</div>
+          <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+        </div>
+      </div>
+      <div class="marathon-card">
+        <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/187/h/8471238dd04bfc42ccdcc32a9607164f.png" alt="">
+        <div class="marathon-info">
+          <div class="marathon-tag">Курс</div>
+          <div class="marathon-title">По питанию</div>
+          <div class="marathon-text"><strong>Сбросить вес без диет и жёстких ограничений.</strong> Избавиться от срывов, заедания и качелей веса.</div>
+          <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</div>
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:24px;text-align:center;margin-bottom:16px">Питание</p>
+  <div class="marathon-list">
+    <div class="marathon-card flagship">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/348/h/98c6cf5575a3e22e424a7efcdfbbc196.png" alt="">
+      <div class="marathon-info"><div class="marathon-badge">БЕСТСЕЛЛЕР</div><div class="marathon-title">ИИ-нутрициолог</div><div class="marathon-text"><strong>Едите без срывов</strong> — питание и анализы в приложении.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/108/h/e802978007ed4b23486233cc59ae6c9d.png" alt="">
+      <div class="marathon-info"><div class="marathon-tag">Курс</div><div class="marathon-title">По питанию</div><div class="marathon-text"><strong>Вес без диет</strong> — без срывов и заедания.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     ЛЮБОВЬ К СЕБЕ
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title" style="text-align:center;font-size:30px;margin-bottom:20px">Любовь к себе</p>
+    <div class="marathon-list">
+      <div class="marathon-card">
+        <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/223/h/9c1c658f32e34dff3aa500d44a2a6e00.png" alt="">
+        <div class="marathon-info">
+          <div class="marathon-title">Любовь к себе 1.0</div>
+          <div class="marathon-text"><strong>Перестать ненавидеть своё отражение</strong> и начать тренироваться из любви, а не из злости.<br><br>Программа для тех, кто худеет годами и всё равно недоволен собой.</div>
+          <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+        </div>
+      </div>
+      <div class="marathon-card">
+        <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/417/h/aa1e13d1be6e5c91fae1b4ea930dba97.png" alt="">
+        <div class="marathon-info">
+          <div class="marathon-title">Любовь к себе 2.0</div>
+          <div class="marathon-text"><strong>Не приносить себя в жертву</strong> — ни делам, ни близким, ни еде. Вторая ступень после 1.0, для тех, кто живёт «потом».</div>
+          <a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</div>
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:24px;text-align:center;margin-bottom:16px">Любовь к себе</p>
+  <div class="marathon-list">
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/253/h/4de59303c835f6c27ffe52b61fe7f1c4.png" alt="">
+      <div class="marathon-info"><div class="marathon-title">Любовь к себе 1.0</div><div class="marathon-text"><strong>Тренироваться из любви,</strong> а не из злости.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+    <div class="marathon-card">
+      <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/232/h/a8e50813d27a044c84be5a24be8a4b9b.png" alt="">
+      <div class="marathon-info"><div class="marathon-title">Любовь к себе 2.0</div><div class="marathon-text"><strong>Не жертвовать собой</strong> — второй этап.</div><a href="https://usmanovafit.gymteam.ru/maysale2026_7" class="btn-pink-sm">Подробнее</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     580 000 УЧЕНИЦ — DESKTOP
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title"><span class="pink">580 000 девушек</span><br>уже тренируются с Катей</p>
+    <div class="white-card">
+      <div class="info-items" style="margin-bottom:20px">
+        <div class="info-item">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="">
+          <div class="info-item-text" style="font-size:17px">Первые видимые результаты уже на 6-й день тренировок</div>
+        </div>
+        <div class="info-item">
+          <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="">
+          <div class="info-item-text" style="font-size:17px">В среднем ученицы теряют 4–6 кг за первый месяц</div>
+        </div>
+      </div>
+      <div class="live-block">
+        <div class="live-status"><span class="live-dot"></span><span class="live-text">Тренируются прямо сейчас</span></div>
+        <div class="live-count" id="liveCount1">3 696</div>
+      </div>
+      <div class="slider-wrap result-slider">
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/94/h/e343f4d439f4b13c84cb913077071cd3.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/230/h/4cf84691bdd21dd0b41c2429d33ce41f.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/255/h/72ba9dfec18d7aa5779fe30e50e96901.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/155/h/8599ac4937cd2e230b6f166b38360fdc.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/160/h/2bd976f53f5b603513aaf6c73c49849e.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/85/h/690560420ca42fc7a6b317093fb821fb.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/139/h/5036c96213b02e41fb598f21fe15a8ae.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/103/h/e6b1004aba9723d7297e885d7b7734c0.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/252/h/d01b54d8feaf7279cbc7c4518c4e2847.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/301/h/02e95b9e4eb6e8e58efee5196132db0b.heic" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/374/h/1b12583b7b7cd12c7ab0b2bdee77c7ef.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/73/h/804bfecb9a8fcf5ec3f16ffaf93cda1e.jpg" alt=""></div>
+      </div>
+      <div class="slide-hint">Листай вправо <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="→"></div>
+    </div>
+  </div></div>
+</div>
+
+<!-- 580 000 — MOBILE -->
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:20px"><span class="pink">580 000 девушек</span><br>уже тренируются с Катей</p>
+  <div class="white-card">
+    <div class="info-items" style="margin-bottom:16px">
+      <div class="info-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt=""><div class="info-item-text">Первые видимые результаты уже на 6-й день</div></div>
+      <div class="info-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt=""><div class="info-item-text">В&nbsp;среднем теряют 4–6&nbsp;кг&nbsp;за&nbsp;первый месяц</div></div>
+    </div>
+    <div class="live-block">
+      <div class="live-status"><span class="live-dot"></span><span class="live-text" style="font-size:13px">Тренируются прямо сейчас</span></div>
+      <div class="live-count" id="liveCount2" style="font-size:24px">3 696</div>
+    </div>
+    <div class="slider-wrap result-slider">
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/94/h/e343f4d439f4b13c84cb913077071cd3.heic" alt=""></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/230/h/4cf84691bdd21dd0b41c2429d33ce41f.heic" alt=""></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/255/h/72ba9dfec18d7aa5779fe30e50e96901.heic" alt=""></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/155/h/8599ac4937cd2e230b6f166b38360fdc.heic" alt=""></div>
+    </div>
+    <div class="slide-hint">Листай вправо <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="→"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     НЕ ЗНАЕТЕ С ЧЕГО НАЧАТЬ
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title" style="text-transform:uppercase;font-size:26px;margin-bottom:12px">НЕ ЗНАЕТЕ, С ЧЕГО НАЧАТЬ?</p>
+    <div class="white-card centered">
+      <p style="font-size:17px;font-weight:500;line-height:1.2;margin-bottom:20px">Напишите нам и подберём программу под вашу цель<br>и уровень. Это бесплатно и быстро.</p>
+      <div class="squares-grid">
+        <a href="https://t.me/UsmanovaSport_bot" target="_blank" class="sq-sm" style="width:60px;height:60px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/91/h/8fec80b0270502eee473a97d551b0561.svg')"></a>
+        <a href="https://vk.ru/usmanovateam" target="_blank" class="sq-sm" style="width:60px;height:60px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/200/h/c25f8ab693de5b24cfd8c069917051b5.svg')"></a>
+        <a href="mailto:help@usmanovasport.ru" class="sq-sm" style="width:60px;height:60px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/314/h/162edcaeb5a552d600eb62fbc50e622c.svg')"></a>
+        <a href="https://max.ru/id7734434533_1_bot" target="_blank" class="sq-sm" style="width:60px;height:60px;background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/140/h/2e4566e258654949d8dff68c39757fcb.png')"></a>
+      </div>
+    </div>
+  </div></div>
+</div>
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="text-transform:uppercase;font-size:20px;margin-bottom:12px">НЕ ЗНАЕТЕ, С ЧЕГО НАЧАТЬ?</p>
+  <div class="white-card centered">
+    <p style="font-size:15px;font-weight:500;line-height:1.2;margin-bottom:16px">Напишите нам и подберём программу под вашу цель и уровень.<br>Это бесплатно и быстро.</p>
+    <div class="squares-grid">
+      <a href="https://t.me/UsmanovaSport_bot" target="_blank" class="sq-sm" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/91/h/8fec80b0270502eee473a97d551b0561.svg')"></a>
+      <a href="https://vk.ru/usmanovateam" target="_blank" class="sq-sm" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/200/h/c25f8ab693de5b24cfd8c069917051b5.svg')"></a>
+      <a href="mailto:help@usmanovasport.ru" class="sq-sm" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/314/h/162edcaeb5a552d600eb62fbc50e622c.svg')"></a>
+      <a href="https://max.ru/id7734434533_1_bot" target="_blank" class="sq-sm" style="background-image:url('https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/140/h/2e4566e258654949d8dff68c39757fcb.png')"></a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     ГАРАНТИИ — DESKTOP
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title">Программы <span class="pink">Кати Усмановой —</span><br>это всегда гарантия</p>
+    <div class="white-card">
+      <div class="guarantee-list">
+        <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/156/h/2763ac160cede385a9750c5c16949f8b.png" alt=""><div class="guarantee-text"><span class="g-title">Гарантия лучшей цены</span>Самая лояльная цена на рынке фитнеса для комплекта тренировок с таким глубоким содержанием.</div></div>
+        <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/405/h/0a9c7a9e95e3ef15eb65dff4c5cd558d.png" alt=""><div class="guarantee-text"><span class="g-title">Гарантия уникальности программ</span>Все программы разработаны лично Катей Усмановой и проверены на её опыте.</div></div>
+        <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/39/h/ed8f51b410433972d8c64a143512c40f.png" alt=""><div class="guarantee-text"><span class="g-title">Гарантия результата при соблюдении всех рекомендаций</span>Задания помогают закреплять результат и мотивируют двигаться дальше.</div></div>
+        <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/53/h/8280b234a81d52529d7f6d108770bd6e.png" alt=""><div class="guarantee-text"><span class="g-title">Гарантия соблюдения сроков обучения</span>Все программы откроются в указанный срок с согласованным доступом.</div></div>
+        <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/482/h/9f1bf7cb3cb138eee913bb9fb6b2cb6d.png" alt=""><div class="guarantee-text"><span class="g-title">Гарантия юридической чистоты сделки</span>Оплата через кассу, вы получите чек на свой e-mail.</div></div>
+        <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/45/h/039d31c6cb12f83456eaa75f51574225.png" alt=""><div class="guarantee-text"><span class="g-title">Гарантия предоставления необходимой информации</span>Мы предоставим все материалы по питанию и тренировкам. У вас не останется вопросов.</div></div>
+      </div>
+    </div>
+  </div></div>
+</div>
+<!-- ГАРАНТИИ MOBILE -->
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:20px">Программы <span class="pink">Кати Усмановой —</span><br>это всегда гарантия</p>
+  <div class="white-card">
+    <div class="guarantee-list">
+      <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/156/h/2763ac160cede385a9750c5c16949f8b.png" alt=""><div class="guarantee-text" style="font-size:14px"><span class="g-title" style="font-size:15px">Гарантия лучшей цены</span>Самая лояльная цена на рынке фитнеса.</div></div>
+      <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/405/h/0a9c7a9e95e3ef15eb65dff4c5cd558d.png" alt=""><div class="guarantee-text" style="font-size:14px"><span class="g-title" style="font-size:15px">Гарантия уникальности программ</span>Разработаны лично Катей.</div></div>
+      <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/39/h/ed8f51b410433972d8c64a143512c40f.png" alt=""><div class="guarantee-text" style="font-size:14px"><span class="g-title" style="font-size:15px">Гарантия результата</span>При соблюдении всех рекомендаций.</div></div>
+      <div class="guarantee-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/482/h/9f1bf7cb3cb138eee913bb9fb6b2cb6d.png" alt=""><div class="guarantee-text" style="font-size:14px"><span class="g-title" style="font-size:15px">Юридическая чистота</span>Оплата через кассу с чеком.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     ДЕВУШКИ ПРЯМО СЕЙЧАС (TALL SLIDER)
+════════════════════════════════════ -->
+<div class="section-block desktop-only">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <p class="sec-title">Девушки, которые тренируются<br>с Катей <span class="pink">прямо сейчас</span></p>
+    <p style="font-size:17px;font-weight:500;line-height:1.2;margin-bottom:20px;text-align:center">Реальные истории, реальные результаты. Присоединяйся — следующая история будет твоей.</p>
+    <div class="white-card">
+      <div class="slider-wrap tall-slider">
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/237/h/2aa546db37de028e6ac3fb2786aa9452.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/38/h/015a42f6b21340f961a0e833b605ff95.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/495/h/b036e1e277a452313500ee564d32226e.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/249/h/dd8e197e7f36e1bee9bd7162290a108b.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/95/h/103262c11e49bf118407189cbc9f6fa7.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/391/h/c2e4edfc1f5e5b4954e6bc3615cf7d2d.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/117/h/17387c8056b84e63d149fbf2be7831f7.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/144/h/ee1a890d85ca6313ede946437c41b602.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/150/h/d5875e3b213d3591fd51ab2d1688f28c.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/55/h/559d6d0bef8e3d5970611b31f7125454.jpg" alt=""></div>
+        <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/361/h/2d2c02e946c10e6fb4d4e2d0ccc4da0d.jpg" alt=""></div>
+      </div>
+      <div class="slide-hint">Листайте вправо <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="→"></div>
+    </div>
+  </div></div>
+</div>
+<div class="section-block-sm mobile-only" style="padding:20px 16px">
+  <p class="sec-title" style="font-size:20px">Девушки, которые тренируются<br>с Катей <span class="pink">прямо сейчас</span></p>
+  <p style="font-size:15px;font-weight:500;line-height:1.2;margin-bottom:14px;text-align:center">Реальные истории, реальные результаты.</p>
+  <div class="white-card">
+    <div class="slider-wrap tall-slider">
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/237/h/2aa546db37de028e6ac3fb2786aa9452.jpg" alt=""></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/38/h/015a42f6b21340f961a0e833b605ff95.jpg" alt=""></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/495/h/b036e1e277a452313500ee564d32226e.jpg" alt=""></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/249/h/dd8e197e7f36e1bee9bd7162290a108b.jpg" alt=""></div>
+      <div class="slider-item"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/95/h/103262c11e49bf118407189cbc9f6fa7.jpg" alt=""></div>
+    </div>
+    <div class="slide-hint">Листайте вправо <img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/295/h/3e5dd3a1d566a7f5fc0745fff3f0158c.png" alt="→"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     FAQ
+════════════════════════════════════ -->
+<div class="section-block">
+  <div class="container"><div style="max-width:800px;margin:0 auto">
+    <p class="sec-title" style="font-size:24px;margin-bottom:20px">Отвечаем на вопросы</p>
+    <div class="white-card">
+      <div class="faq-list" id="faq">
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Подойдёт ли мне программа, если я никогда не тренировалась?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Да. На витрине есть программы для старта с нуля — например, Метод Усмановой и Марафон стройности. Катя показывает и объясняет каждое движение, вы просто повторяете. Если не знаете, с чего начать, напишите нам — поможем выбрать программу под вашу цель и уровень.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Сколько времени в день нужно на тренировки?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>От 20 до 45 минут. Заниматься можно в любое удобное время — расписания нет, уроки открыты, включаете когда вам удобно.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Можно ли тренироваться дома? Нужно ли оборудование?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Да, все программы рассчитаны на занятия дома. Для большинства достаточно коврика и собственного веса. Для некоторых пригодится фитнес-резинка или лёгкие гантели — их можно заменить бутылками с водой.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">На какой срок открывается доступ к программе?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Срок доступа указан в описании каждой программы.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Можно ли оплатить в рассрочку?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Да, рассрочка доступна. Условия указаны при оформлении заказа.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Могу ли я оплатить картой иностранного банка?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Да. При оформлении нажмите «Оплатить картой иностранного банка», выберите удобный способ и подтвердите оплату.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Я живу не в России. Смогу заниматься?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Да. Тренировки доступны в любой точке мира — нужен только смартфон, планшет или компьютер с интернетом.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Как я получу доступ после оплаты?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Доступ открывается в личном кабинете сразу после оплаты. Авторизация — по номеру телефона, который указывали при оформлении заказа.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Я оплатила, но не вижу доступ. Что делать?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Проверьте, что авторизовались по тому же номеру телефона. Письмо-подтверждение приходит на почту в течение суток — загляните и в папку «Спам». Если доступа нет, напишите в поддержку.</p></div></div>
+        <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Остались вопросы?</span><span class="faq-icon">+</span></div><div class="faq-answer"><p>Напишите нам:<br>ВК: <a href="https://vk.ru/usmanovateam" target="_blank">vk.ru/usmanovateam</a><br>Telegram: <a href="https://t.me/UsmanovaSport_bot" target="_blank">@UsmanovaSport_bot</a><br>Почта: <a href="mailto:help@usmanovasport.ru">help@usmanovasport.ru</a></p></div></div>
+      </div>
+    </div>
+  </div></div>
+</div>
+
+<!-- PUSH SUBSCRIBE PROMO -->
+<div class="section-block" style="padding:0 0 40px">
+  <div class="container"><div style="max-width:600px;margin:0 auto">
+    <div class="white-card" style="text-align:center;padding:30px 24px">
+      <p style="font-size:22px;font-weight:600;margin-bottom:8px">Получайте новые тренировки первыми 🔔</p>
+      <p style="font-size:14px;color:var(--text-gray);margin-bottom:20px">Подпишитесь на уведомления — акции, новые программы и мотивация от Кати</p>
+      <button class="btn-pink" onclick="requestPush()" style="padding:16px 36px">Подписаться</button>
+      <p id="push-status" style="font-size:13px;color:var(--text-light);margin-top:12px;min-height:18px"></p>
+    </div>
+  </div></div>
+</div>
+
+<!-- ═══════════════════════════════════
+     FOOTER
+════════════════════════════════════ -->
+<footer>
+  <div class="footer-company">
+    <p><strong>©️ ООО «Онлайн Фитнес», 2020 — 2026.</strong></p>
+    <p>ИНН 7734434533<br>КПП 773401001<br>ОГРН 1207700175209<br><br>г.Москва, ул.Щукинская, д.2, этаж/офис цокольный/32</p>
+  </div>
+  <div class="footer-links">
+    <a href="https://usmanovafit.gymteam.ru/oferta_fitnes" target="_blank">Оферта</a>
+    <a href="https://usmanovafit.gymteam.ru/protection_fitnes" target="_blank">Политика конфиденциальности</a>
+    <a href="https://usmanovafit.gymteam.ru/personaldata" target="_blank">Согласие на обработку персональных данных</a>
+  </div>
+  <div class="footer-social">
+    <a href="https://vk.ru/usmanovateam" target="_blank"><img src="https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/200/h/c25f8ab693de5b24cfd8c069917051b5.svg" alt="VK"></a>
+    <a href="https://t.me/UsmanovaSport_bot" target="_blank"><img src="https://fs.getcourse.ru/fileservice/file/download/a/656842/sc/91/h/8fec80b0270502eee473a97d551b0561.svg" alt="Telegram"></a>
+    <a href="https://max.ru/id7734434533_1_bot" target="_blank"><img src="https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/140/h/2e4566e258654949d8dff68c39757fcb.png" alt="MAX"></a>
+  </div>
+</footer>
+
+<!-- COOKIE BANNER -->
+<div id="cookie-banner">
+  <p>Мы используем cookie-файлы. Это нужно для лучшей работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с этим.</p>
+  <button class="cookie-btn" onclick="acceptCookie()">Ok</button>
+</div>
+
+<script>
+// ── SERVICE WORKER ──
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+
+// ── PUSH BANNER ──
+window.addEventListener('DOMContentLoaded', () => {
+  if (!localStorage.getItem('pushDismissed') && 'Notification' in window && Notification.permission === 'default') {
+    setTimeout(() => document.getElementById('push-banner').classList.add('visible'), 3000);
+  }
+  if (localStorage.getItem('cookieAccepted')) {
+    document.getElementById('cookie-banner').classList.add('hidden');
+  }
+});
+
+function closePushBanner() {
+  document.getElementById('push-banner').classList.remove('visible');
+  localStorage.setItem('pushDismissed', '1');
+}
+
+async function requestPush() {
+  if (!('Notification' in window)) return;
+  const st = document.getElementById('push-status');
+  const perm = await Notification.requestPermission();
+  closePushBanner();
+  if (perm === 'granted') {
+    if (st) { st.textContent = '✅ Вы подписаны на уведомления!'; st.style.color = 'green'; }
+    setTimeout(() => new Notification('Фитнес с Катей Усмановой 💪', {
+      body: 'Добро пожаловать! Вы подписаны на обновления.',
+      icon: 'https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/240/h/fb783df3c47bb9bdf8432ac158d24131.png'
+    }), 500);
+  } else if (perm === 'denied') {
+    if (st) { st.textContent = 'Уведомления заблокированы. Разрешите в настройках браузера.'; }
+  }
+}
+
+// ── COOKIE ──
+function acceptCookie() {
+  localStorage.setItem('cookieAccepted', '1');
+  document.getElementById('cookie-banner').classList.add('hidden');
+}
+
+// ── FAQ ──
+function toggleFaq(el) {
+  const item = el.closest('.faq-item');
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.faq-icon').textContent = '+';
+  });
+  if (!wasOpen) {
+    item.classList.add('open');
+    item.querySelector('.faq-icon').textContent = '×';
+  }
+}
+
+// ── LIVE COUNTER ──
+let liveN = 3696;
+function updateLive() {
+  liveN = Math.max(3500, liveN + Math.floor(Math.random() * 10) - 5);
+  const fmt = liveN.toLocaleString('ru-RU');
+  const el1 = document.getElementById('liveCount1');
+  const el2 = document.getElementById('liveCount2');
+  if (el1) el1.textContent = fmt;
+  if (el2) el2.textContent = fmt;
+}
+setInterval(updateLive, 5 * 60 * 1000);
+</script>
+</body>
+</html>
