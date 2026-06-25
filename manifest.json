@@ -1,0 +1,16 @@
+{
+  "name": "Фитнес с Катей Усмановой",
+  "short_name": "УсмановаФит",
+  "description": "Приведите тело в форму с чемпионкой Катей Усмановой без диет, голода и запретов",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#e8b4a0",
+  "icons": [
+    {
+      "src": "https://fs.getcourse.ru/fileservice/file/download/a/934144/sc/b9c77eb09cdae6dee48606d88134a74c.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
